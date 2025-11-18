@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset='utf-8'>
+        <title>Aula JQuery</title>
+        <link rel='stylesheet' type='text/css' href='style.css'>
+        <script src='https://code.jquery.com/jquery-3.7.1.js'></script>
+        <script src='script.js'></script>
+    </head>
+    <body>
+        <div class="faq-container">
+            <h2>Perguntas Frequentes</h2>
+            <input type="text" id="busca-faq" placeholder="Digite para buscar...">
+
+            <div id="faq-list">
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é JQuery?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Uma biblioteca de JavaScript que simplifica a manipulação de elementos HTML, o tratamento de eventos e a criação de animações, com o lema "escreva menos, faça mais".
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Por que usar JQuery?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Para simplificar o código, garantir a compatibilidade entre diferentes navegadores e agilizar o desenvolvimento de interações dinâmicas em páginas web.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Como incluir o JQuery em uma página?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Através da tag &lt;script&gt;, seja baixando o arquivo jQuery e apontando para o caminho local, ou utilizando um link de uma CDN (Content Delivery Network).
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Quais os tipos de seletores do jQuery para capiturar ID e Class?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Para ID, utiliza-se o seletor $("#id"), e para classe, $(".classe").
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Porque devemos capturar eventos dentro de um $(document).ready({ /* código */})?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Para garantir que o código JavaScript só seja executado após a página HTML ser completamente carregada, evitando erros ao tentar manipular elementos que ainda não existem.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença do evento de keyup e keydown?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        O evento keydown é disparado quando uma tecla é pressionada, enquanto o keyup ocorre quando a tecla é solta.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença do jQuery para o JavaScript puro?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        jQuery é uma biblioteca construída sobre JavaScript. Ele oferece uma sintaxe mais simples e concisa para realizar tarefas comuns que exigiriam mais linhas de código em JavaScript puro, especialmente em manipulação de DOM e requisições AJAX.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença entre == e === em JavaScript?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        O operador == compara dois valores após fazer conversões de tipo (comparação frouxa), enquanto === compara tanto o valor quanto o tipo, sem conversão (comparação estrita). É sempre recomendado usar === para evitar resultados inesperados.
+                    </div>
+                </div>           
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é o Box Model no CSS?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        É um modelo que descreve como os elementos HTML são renderizados. Cada elemento é uma "caixa" retangular composta por quatro partes, de dentro para fora: o conteúdo (content), o preenchimento (padding), a borda (border) e a margem (margin).
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é "method chaining" (encadeamento de métodos) no jQuery?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        É a prática de chamar múltiplos métodos jQuery em sequência no mesmo seletor. Isso é possível porque a maioria dos métodos retorna o próprio objeto jQuery, permitindo uma nova chamada em seguida. Ex: $('#meuEl').addClass('ativo').slideDown();.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Para que serve a propriedade display: flex no CSS?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        A propriedade display: flex ativa o layout Flexbox, um modelo que permite criar layouts unidimensionais complexos de forma mais fácil e previsível. Ele oferece um controle poderoso sobre o alinhamento, espaçamento e ordenação dos itens dentro de um contêiner.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença entre let, const e var para declarar variáveis?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        var tem escopo de função e pode ser redeclarada. let e const têm escopo de bloco. let permite que o valor seja reatribuído, enquanto const cria uma variável cujo valor não pode ser alterado após a inicialização.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é especificidade no CSS e como ela funciona?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Especificidade é a regra que os navegadores usam para determinar qual estilo CSS é mais relevante e deve ser aplicado a um elemento. Regras com seletores mais específicos (como IDs) têm prioridade sobre regras menos específicas (como seletores de tag ou classe).
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é AJAX e como o jQuery facilita seu uso?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        AJAX (Asynchronous JavaScript and XML) é uma técnica para carregar dados de um servidor e atualizar partes de uma página sem a necessidade de recarregá-la por completo. O jQuery simplifica o AJAX com métodos como $.ajax(), $.get() e $.post().
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença entre pseudo-classes e pseudo-elementos em CSS?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Uma pseudo-classe seleciona elementos em um estado específico (ex: :hover). Um pseudo-elemento estiliza uma parte específica de um elemento (ex: ::before para inserir conteúdo antes do elemento ou ::first-line para estilizar a primeira linha de um texto).
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        O que é um "Closure" em JavaScript?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        Um closure (ou fechamento) ocorre quando uma função "se lembra" do ambiente em que foi criada, mesmo que seja executada fora desse ambiente. Isso permite que uma função interna acesse as variáveis de sua função externa contenedora.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="pergunta">
+                        Qual a diferença entre position: relative, absolute e fixed?
+                        <span class="icone">+</span>
+                    </div>
+                    <div class="resposta">
+                        relative posiciona um elemento em relação à sua posição normal. absolute posiciona um elemento em relação ao seu ancestral posicionado mais próximo. fixed posiciona um elemento em relação à janela do navegador, fazendo com que ele permaneça no mesmo lugar durante a rolagem da página.
+                    </div>
+                </div>                
+            </div>
+        </div>
+
+        <a href="https://www.google.com" id="voltar-topo">↑</a>
+    </body>
+</html>
